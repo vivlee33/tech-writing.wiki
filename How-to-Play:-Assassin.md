@@ -57,7 +57,7 @@ Players will receive their Target via private communication with the Administrat
 > 4. If termination is approved by Administration, Player will receive a new Target (terminated Target's Target) and terminated Target is removed from pool of Players
 > 5. Target termination will be announced to all Administration and Players by midnight the same day
 
-**If Target termination is judged to be illegal or out of bounds, the Administration can:**
+**If Target termination is judged to be illegal or out of bounds, possible penalties the Administration can distribute are:**
 > 1. Issue a warning and continue the game
 > 2. Issue a handicap and continue the game
 >> * Handicaps for the Player can range from decreasing the range of Target shooting from below the head to chest only, increasing witnesses from 1 person to 2 persons, increasing bounds of safety zones, to anything else within the Administration's unanimous vote.
@@ -83,7 +83,15 @@ An Administer must then announce terminations to all Administration and Players.
 
 ### 6. Last two players
 
-When only two Players are left, Administrators must then decide if the player will continue to hunt each other down or face-off in a duel. The first Player to exterminate the other is the winner.
+When only two Players are left, the Administration must then decide if the player will continue to hunt each other down or face-off in a duel. The first Player to exterminate the other is the winner.
+
+## Modified games
+
+Possible modifications to the game include but are not limited to:
+
+> * **Partners:** Each Player is assigned a partner. Partners may know and help terminate each other's Targets.
+> * **Countdowns:** Each round is limited to a timeframe of choice (a week, 3 days, 24 hours, etc.). Players must terminate their Target by the end of the round or be disqualified.
+> * **Caught:** Players can try to find who their Assassin is. If they are able to figure out who it is, they can attack the Assassin and terminate them. However, if they identify and attack the incorrect Assassin, they will be penalized according to the Administration.
 
 ## Disqualification Rules
 
@@ -95,7 +103,8 @@ Standard rules are as follows:
 >> NOTE: The location of the TARGET determines the legitimacy of the termination
 > 4. All terminations must be witnessed by a witness and the Target
 > 5. All terminations MUST HAVE photographic/video evidence and be sent to the Administration for approval within 2 hours of termination
-> 6. All terminations must occur below the head and be witnessed by the WITNESS AND TARGET, unless previously handicapped by the Administration.
+> 6. All terminations must occur below the head and be witnessed by the WITNESS AND TARGET, unless previously handicapped by the Administration; repeated headshots will be subject to penalty
 > 7. Disputes are to be settled by majority Administration vote
 >> If any disputes can not be settled, ruling will favor Target
-> 8. Anyone found to be in breach of Disqualification Rules or termination falsification will be eliminated from the game, including any Witnesses if they are a Player and are found to be 
+> 8. Any and all illegal, vicinity/campus rule-breaking, and/or unsafe activities will be deemed grounds for disqualification
+> 9. Anyone found to be in breach of Disqualification Rules or termination falsification will be eliminated from the game, including any Witnesses if they are a Player and are found to be accomplices
