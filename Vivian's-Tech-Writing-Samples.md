@@ -1,6 +1,6 @@
 # Welcome to Vivian's Tech Writing Samples!
 
-### Below you'll find a few samples of writing and instructions I have worked on.
+**Below you'll find a few samples of writing and instructions I have worked on.**
 
 ## Instructions & Gameplay
 
